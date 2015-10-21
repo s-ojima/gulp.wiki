@@ -3,6 +3,7 @@
 [http://brew.sh/index_ja.html](http://brew.sh/index_ja.html)
 
 既にインストール済みの場合は以下コマンドでHomebrewを最新にしとく。
+
 `brew update`
 
 ### node.jsのインストール
